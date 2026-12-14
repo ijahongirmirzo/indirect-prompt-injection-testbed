@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.DS_Store
+.mpl/
+results/try*.jsonl
+results/runs_mine*.jsonl
